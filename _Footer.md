@@ -1,0 +1,1 @@
+Автор публікації [Vladyslav Tarhonskyi](https://github.com/tarhonskyi)
